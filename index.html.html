@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOVE_PROTOCOL</title>
+    <style>
+        body {
+            background-color: black;
+            color: #00FF41; /* Green Matrix */
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+            text-shadow: 0 0 8px #00FF41;
+        }
+
+        .matrix-text {
+            font-size: 1.1rem;
+            white-space: pre;
+            line-height: 1.3;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .heart {
+            font-size: 1.2rem;
+            white-space: pre;
+            line-height: 1;
+            color: #00FF41;
+            animation: pulse 1s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 0.8; }
+            50% { transform: scale(1.05); opacity: 1; text-shadow: 0 0 15px #00FF41; }
+            100% { transform: scale(1); opacity: 0.8; }
+        }
+
+        .loading {
+            margin-top: 15px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="matrix-text">
+010101010101010101010101010101
+101                        101
+010  I LOVE YOU SO MUCH    010
+101        ALAE            101
+010                        010
+101010101010101010101010101010
+    </div>
+
+    <div class="heart">
+      0101      0101
+    01010101  01010101
+    101010101010101010
+    010101010101010101
+      10101010101010
+        0101010101
+          101010
+            01
+    </div>
+
+    <div class="loading">"With you, every moment feels like a beautiful dream come true."
+  </div>
+
+</body>
+</html>
